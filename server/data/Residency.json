@@ -2834,7 +2834,1888 @@
    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1775841756/71_06_img_f5mj31.webp",
    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1775841756/71_10_img_sigklc.webp"
 
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Jardim Pérola",
+  "description":"Casa à venda por R$ 280.000,00 na Praia de Amaralina, Jardim Pérola III uma excelente oportunidade para quem busca conforto, praticidade e um ótimo custo-benefício! O imóvel conta com 2 quartos bem distribuídos, sala de estar e jantar, proporcionando um ambiente aconchegante para a família, além de quintal ideal para momentos de lazer ou futuras ampliações e vaga para até 2 carros. Não perca a chance de conquistar seu imóvel próprio com um valor acessível!",
+  "price":{"$numberLong":"280000"},
+  "address":"Rua Praia de Amaralina, Jardim Pérola III - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176381/72_01_img_atgibc.webp",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "2"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP24",
+  "financing":" Não informado",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176381/72_01_img_atgibc.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176380/72_03_img_udtvre.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176380/72_02_img_vwjwhc.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176380/72_07_img_wlun8l.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176380/72_04_img_pcv26p.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176380/72_08_img_aauipe.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176381/72_05_img_k4whxl.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176381/72_06_img_zxmktd.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176381/72_09_img_mjrraq.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176381/72_10_img_ygkqwp.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176382/72_12_img_ifpjfn.webp",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776176382/72_11_img_xthlbp.webp" 
+
+    ]},
+
+      {"_id":{"$oid":""},
+  "title":"Aricanduva",
+  "description":"Apartamento mobiliado à venda na região do Aricanduva por R$ 365.000,00, com possibilidade de financiamento, localizado no 9º andar, contando com vaga de garagem fixa e coberta, portaria 24 horas para mais segurança e salão de festas para momentos de lazer. Uma excelente oportunidade para quem busca conforto, praticidade e um imóvel pronto para morar!",
+  "price":{"$numberLong":"365000"},
+  "address":"Aricanduva - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200751/73_03_img_xfqdqa.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP26",
+  "financing":" Não informado",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200751/73_03_img_xfqdqa.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200750/73_02_img_w123wz.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200751/73_05_img_eqaqux.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200752/73_11_img_wpvd8h.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200752/73_13_img_oxwlr6.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200751/73_06_img_cbo1px.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200751/73_08_img_zb51om.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200752/73_12_img_e4agfw.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200755/73_16_img_pl3as0.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200752/73_09_img_cz8sg1.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200751/73_07_img_hiywnt.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200754/73_14_img_r1lnes.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200755/73_15_img_r6kv0m.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200752/73_10_img_x0lv39.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776200730/73_01_img_lpb4go.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1776201272/73_video_gqdbgk.mp4"
+
+    ]},
+
+
+    
+      {"_id":{"$oid":""},
+  "title":"Itaquera",
+  "description":"Sobrado à venda em Itaquera, próximo ao Hospital Santa Marcelina, por R$ 460.000,00 (aceita financiamento). O imóvel é mobiliado e será entregue com móveis e eletrodomésticos, contando com 2 suítes, 1 banheiro social, sala, cozinha, lavanderia, 1 vaga de garagem, 65 m² de área e condomínio no valor de R$ 200,00.",
+  "price":{"$numberLong":"365000"},
+  "address":"Itaquera - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956745/74_04-img_d4rqaf.jpg",
+   "facilities": {
+    "bathrooms": "3",
+    "bedrooms": "2",
+    "area": "65m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP26",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956745/74_04-img_d4rqaf.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_09-img_n5ako3.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956749/74_01-img_myyrhl.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_13-img_nfs02a.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_08-img_knvsq3.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_13-img_nfs02a.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956745/74_02-img_trvi2y.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_11-img_rx0ley.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956745/74_05-img_ismhx7.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_14-img_ekesce.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956747/74_17-img_zprsbl.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956745/74_06-img_mm0e3p.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956745/74_03-img_e9cngi.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956745/74_07-img_yfztuq.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_10-img_yppibu.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956747/74_16-img_iuvr84.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956747/74_15-img_wyhos3.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1776956746/74_12-img_we4r2o.jpg"
+
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Aricanduva",
+  "description":"AP 3 DORMS | SACADA GOURMET | ANDAR ALTO.  Zona Leste / Aricanduva / Carrão. Cond. Canadá, Av. Belarmino Ferreira (Av. Aricanduva). Apartamento com 64m², 3 dormitórios, sacada gourmet, 2 banheiros, 1 vaga de carro + 1 de moto, localizado no 6º andar com vista livre. Possui móveis planejados, cooktop, forno e infraestrutura para ar-condicionado. Condomínio completo com piscina, academia, quadra, salão e mercadinho. Valor de R$ 550.000,00 e aceita carro como parte do pagamento.",
+  "price":{"$numberLong":"550000"},
+  "address":"Aricanduva - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019253/75_12_img_nboxga.jpg",
+   "facilities": {
+    "bathrooms": "2",
+    "bedrooms": "3",
+    "area": "64m²",
+    "garage": "2"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP27",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019253/75_12_img_nboxga.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019252/75_02_img_wawxqa.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019254/75_13_img_t5jrjh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019254/75_14_img_mpzmmo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019254/75_15_img_kberdo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019264/75_16_img_edvllk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019264/75_17_img_duhlvd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019264/75_18_img_pfewfd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019271/75_22_img_gme6sl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019265/75_21_img_nceh7g.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019265/75_19_img_clgsht.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019252/75_03_img_bxwuvr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019252/75_07_img_nhc1bk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019252/75_08_img_vyrock.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019252/75_04_img_k13ntk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019253/75_05_img_tyvydj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019253/75_06_img_cyhhxg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019253/75_09_img_jiw07z.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019253/75_10_img_gyvkle.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778019253/75_11_img_z0mnfg.jpg"
+
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Apartamento à venda na Rua Moisés de Corena. Excelente oportunidade para sair do aluguel e conquistar seu imóvel próprio! Apartamento térreo com 46m², 2 dormitórios, vaga de garagem rotativa e condomínio com taxa acessível de apenas R$ 200,00. Tudo isso por apenas R$ 140.000,00, ideal para quem busca praticidade, conforto e um ótimo custo-benefício. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"140000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506982/76_01-img_nr2rpf.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP28",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506982/76_01-img_nr2rpf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506983/76_02-img_rcehgc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506988/76_04-img_zhob35.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506989/76_05-img_xylvdv.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506991/76_06-img_iizbgk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506994/76_07-img_dzqu04.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506987/76_03-img_ditrw6.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1778506996/76_08_video_sibont.mp4"
+
+    ]},
+
+      {"_id":{"$oid":""},
+  "title":"Itaquera",
+  "description":"APARTAMENTO PARA VENDA EM ITAQUERA. Ótima oportunidade para quem procura um imóvel funcional, aconchegante e com excelente localização! Com 42m² muito bem distribuídos, o apartamento possui 2 dormitórios, sala, cozinha, banheiro e 1 vaga de garagem. Valor de R$ 250.000,00 e aceita financiamento, facilitando a realização do sonho da casa própria. Entre em contato para mais informações!",
+  "price":{"$numberLong":"250000"},
+  "address":"Itaquera - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506996/77_01_img_xbaofp.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "42m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP29",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507019/77_14_img_ze4xxl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507013/77_11_img_gw7dvh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507012/77_10_img_ixv1bg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507010/77_09_img_l04vbq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506997/77_02_img_hp5chw.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507005/77_06_img_srthwh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778506996/77_01_img_xbaofp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507001/77_03_img_rnrebf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507002/77_04_img_brbfah.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507007/77_07_img_qhctny.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507009/77_08_img_a9um8q.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507016/77_12_img_rwp61g.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507017/77_13_img_fhzvbs.jpg"
+
+    ]},
+
+      {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Apartamento à venda na Região da Metalurgicos. Excelente opção para morar ou investir! Localizado na Rua Senador Nelson Carneiro, este apartamento no 4º andar possui condomínio com playground, trazendo mais conforto e lazer para a família. Aceita financiamento e está disponível por apenas R$ 153.000,00. Aproveite essa oportunidade e venha conhecer!",
+  "price":{"$numberLong":"153000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507027/78_05_img_furtn3.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP30",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507034/78_09_img_qk0bq8.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507030/78_07_img_w7yfpy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507029/78_06_img_ek3jrq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507027/78_05_img_furtn3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507026/78_04_img_ylxsfi.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507023/78_03_img_f9zate.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507022/78_02_img_mfm1xi.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507036/78_10_img_cpwikm.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1778507032/78_08_img_gnefqk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1778507025/78_01_video_lexzll.mp4"
+
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Setor G",
+  "description":"Apartamento à venda na Rua Domenico Alegri, na região do Setor G, por R$ 140.000,00, uma excelente oportunidade para quem deseja sair do aluguel e conquistar o próprio imóvel. O apartamento é térreo, sem ser de passagem, oferecendo mais privacidade e praticidade no dia a dia, além de contar com vaga de garagem rotativa. Aceita financiamento e, para propostas à vista, há possibilidade de negociação no valor. Uma ótima opção para morar ou investir em um imóvel com excelente custo-benefício.",
+  "price":{"$numberLong":"140000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199850/80_08_img_mbgvhp.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP31",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199852/80_10_img_a2dcxd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199851/80_09_img_qepnny.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199850/80_08_img_mbgvhp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199849/80_07_img_n27hf6.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199847/80_06_img_cox1oy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199846/80_05_img_jv97ak.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199844/80_03_img_hslx5r.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199841/80_01_img_gfkgam.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199841/80_02_img_gagnvn.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779199854/80_11_img_ic3fe1.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1779199856/80_04_video_jo4qbh.mp4"
+
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Apartamento à venda totalmente reformado e pronto para morar, ideal para quem quer sair do aluguel e conquistar o próprio imóvel. Conta com 2 quartos, sala moderna com teto rebaixado e iluminação em LED, cozinha planejada com armários e acabamento em granito, além de banheiro e lavanderia com ótimo acabamento, trazendo conforto e praticidade no dia a dia. Um apartamento bonito, aconchegante e pronto para entrar sem precisar gastar com reforma. Valor de R$167.000,00, imóvel quitado, não aceita financiamento mas aceita propostas, condomínio com salão de festas e vaga para moto. Uma excelente oportunidade para investir no seu futuro e conquistar seu patrimônio próprio.",
+  "price":{"$numberLong":"167000"},
+  "address":"Paulistinha - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287024/81_06_img_dmdewb.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP31",
+  "financing":" NÃO",
+  "iptu":" null",
+  "downPayment":" 167000",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287024/81_06_img_dmdewb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287009/81_03_img_w4hiwa.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287029/81_07_img_f2m53l.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287033/81_08_img_o4ikvl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287048/81_11_img_zk5pg7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287042/81_10_img_zpwr35.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287019/81_05_img_kzrhp0.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287038/81_09_img_k2y3oq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287014/81_04_img_zibx62.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287005/81_02_img_uveymj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1779287000/81_01_img_jnammf.jpg"
+
+    ]},
+
+    
+      {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Apartamento pronto para morar, nunca habitado, ideal para quem busca praticidade, conforto e excelente localização. Com 32 m² bem distribuídos, o imóvel está situado ao lado dos hipermercados Assaí, Negreiros e Bem Barato, além de estar próximo ao Shopping Cidade Tiradentes, facilitando o acesso a comércio, serviços e lazer. O condomínio oferece infraestrutura completa, com portaria 24 horas, 2 elevadores sociais e 1 elevador de serviço, brinquedoteca, playground externo, bicicletário, academia, mini mercado e salão de festas, proporcionando mais comodidade e qualidade de vida para toda a família. Uma excelente oportunidade para sair do aluguel e conquistar seu imóvel próprio, com valor de R$ 190.000,00, apto para financiamento.",
+  "price":{"$numberLong":"190000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698999/82_05_img_bg1wv9.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "32m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP33",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699008/82_21_img_ohjymq.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699002/82_16_img_zkabsl.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698993/82_01_img_jw27sx.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698994/82_02_img_yh7gtq.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699007/82_17_img_fdngge.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699001/82_14_img_qlfsnk.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699001/82_15_img_vtvk4y.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699000/82_08_img_ong0rd.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699000/82_07_img_nywnhx.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698996/82_03_img_utca0k.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698994/82_02_img_yh7gtq.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698993/82_01_img_jw27sx.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698999/82_05_img_bg1wv9.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781698999/82_04_img_rlgtbx.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699000/82_10_img_suavro.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699000/82_06_img_wiesvy.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699000/82_11_img_m36uls.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699001/82_12_img_burmiz.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699001/82_13_img_m2a8eh.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699008/82_18_img_yaxjcn.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699008/82_19_img_nbg8vp.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781699008/82_20_img_hffbxj.jpg"
+
+    ]},
+
+      {"_id":{"$oid":""},
+  "title":"Sarandi",
+  "description":"Oportunidade na região do Sarandi! Apartamento com 46m², muito bem distribuídos, contando com 2 dormitórios, sala aconchegante, cozinha, lavanderia, banheiro e 1 vaga fixa de garagem. Ideal para quem deseja sair do aluguel e conquistar o próprio imóvel com segurança e tranquilidade. Com valor de apenas R$ 135.000,00 e aceitando financiamento, esta é a chance de investir no seu futuro, construir patrimônio e garantir mais estabilidade para você e sua família. Não perca essa oportunidade de realizar o sonho da casa própria!",
+  "price":{"$numberLong":"135000"},
+  "address":"Sarandi - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873054/83_03_img_yecykk.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP34",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873054/83_03_img_yecykk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873053/83_07_img_hfvutq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873053/83_01_img_w9cvxg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873053/83_02_img_jqorj2.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873054/83_04_img_jfuzhg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873054/83_06_img_b1s2no.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873054/83_05_img_miswl9.jpg"
+
+    ]},
+
+      {"_id":{"$oid":""},
+  "title":"Setor G",
+  "description":"Apartamento à Venda na Região do Setor G! Excelente oportunidade para quem busca conforto, praticidade e um imóvel pronto para morar. Localizado no 4º andar, o apartamento conta com ambientes reformados e móveis planejados que permanecerão no imóvel, proporcionando mais economia e comodidade para o novo proprietário. Possui vaga de garagem rotativa e aceita financiamento, facilitando a realização do sonho da casa própria. Tudo isso por apenas R$ 150.000,00. Invista no seu futuro, saia do aluguel e conquiste um patrimônio para você e sua família. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"150000"},
+  "address":"Setor G - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873056/84_03_img_hwjlzx.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP35",
+  "financing":" Não informado",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873056/84_03_img_hwjlzx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873056/84_02_img_ibaujn.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873056/84_04_img_yzibye.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873057/84_05_img_koaok8.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873058/84_06_img_bdws9g.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873058/84_07_img_pcmdot.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1781873057/84_01-video_i5c7zm.mp4"
+
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Apartamento à venda na rua Mirim! Excelente oportunidade para quem busca um imóvel próprio ou deseja investir. Apartamento reformado, localizado no 17º andar, com vaga de garagem, proporcionando mais conforto, praticidade e uma ótima vista. O imóvel possui saldo devedor de R$ 148.000,00, com parcelas de apenas R$ 1.050,00 por mês, e está sendo vendido por R$ 125.000,00 à vista. Uma excelente chance de conquistar seu patrimônio com condições acessíveis e morar em um apartamento pronto para receber você e sua família. Entre em contato e saiba mais!",
+  "price":{"$numberLong":"125000"},
+  "address":" Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873058/85_01_img_qbmkeb.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP36",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873058/85_01_img_qbmkeb.jpgz",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873058/85_02_img_hgilxc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873058/85_03_img_irgtvx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873059/85_04_img_ebxqdj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873059/85_05_img_kcbma3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1781873094/85_06_img_upcu03.jpg"
+
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Apartamento à venda na Cidade Tiradentes, São Paulo. Excelente oportunidade para sair do aluguel. O imóvel conta com 2 quartos, sala, cozinha, banheiro, lavanderia e garagem fechada. Localizado no térreo, não fica em área de passagem, proporcionando mais privacidade, além de ser bem arejado e ventilado. Há duas opções de negociação: entrada de R$ 100.000,00 e transferência das parcelas da Cohab, com saldo devedor para quitação de aproximadamente R$ 27.000,00, ou aquisição por R$ 130.000,00 através de financiamento bancário. Entre em contato para mais informações, fotos e agendamento de visita.",
+  "price":{"$numberLong":"130000"},
+  "address":" Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782227885/86-01-img_nwf5kh.jpg",
+   "facilities": { 
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP37",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782227885/86-01-img_nwf5kh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782227885/86-03-img_abdj9t.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782227885/86-05-img_ai7ghv.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782227885/86-04-img_cx89bd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782227886/86-07-img_jphfpv.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782227886/86-08-img_gwpuzf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1782227890/86-video_nhohxg.mp4"
+
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Excelente oportunidade para conquistar seu imóvel próprio! Apartamento totalmente reformado, localizado na Rua Arroio Arrapongas, no 4º andar, pronto para morar, é só entrar com seus móveis. O imóvel está vazio, conta com vaga de garagem rotativa e está sendo vendido por R$ 120.000,00, com assunção do saldo devedor da Cohab de apenas R$ 22.000,00. O proprietário também aceita carro como parte do pagamento, facilitando ainda mais a negociação. Aproveite essa chance de investir no seu patrimônio e sair do aluguel com um imóvel pronto para receber você e sua família!",
+  "price":{"$numberLong":"120000"},
+  "address":" Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782476861/87_02-img_sxj3mw.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},  
+  "code":"AP38",
+  "financing":" Não informado",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782476862/87_04-img_ywpcrd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782476861/87_06-img_cqznll.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782476861/87_02-img_sxj3mw.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782476861/87_03-img_o2fqzx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782476861/87_05-img_lvevxh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1782476861/87_01-img_ikmf8r.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1782476868/87_video_cqinul.mp4"
+
+    ]},
+
+      {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Excelente oportunidade de morar em um apartamento nos Têxteis, localizado a menos de 5 minutos do Terminal Cidade Tiradentes, oferecendo praticidade e fácil acesso ao transporte. O condomínio conta com piscina, playground, salão de festas, portaria 24 horas com segurança, elevador, vaga para moto e uma agradável vista livre. O imóvel aceita financiamento, tornando a conquista da casa própria ainda mais acessível. Aproveite essa oportunidade de investir no seu patrimônio e sair do aluguel! Valor de venda: R$ 220.000,00.",
+  "price":{"$numberLong":"220000"},
+  "address":" Têxteis, Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1783512900/88_01_img_mxywef.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP39",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1783512901/88_05_img_opv9bl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1783512900/88_02_img_b1wdda.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1783512900/88_01_img_mxywef.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1783512900/88_03_img_tbuotg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1783512900/88_04_img_d56q1s.jpg"
+
+    ]},
+
+
+     {"_id":{"$oid":""},
+  "title":"Têxteis",
+  "description":"Apartamento à venda nos Têxteis! Excelente oportunidade para conquistar a casa própria com um ótimo custo-benefício. Localizado no 5º andar, o imóvel conta com vaga de garagem fixa, cozinha planejada que permanece no apartamento e aceita financiamento, facilitando a realização do seu sonho. Tudo isso por apenas R$ 175.000. Não perca essa chance de investir em um imóvel que une conforto, praticidade e excelente valor. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"175000"},
+  "address":" Têxteis, Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156098/89_08_img_nk6ijy.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP40",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156088/89_05_img_s6wm6l.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156081/89_07_img_uhgmuo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156071/89_01_img_ozkhn0.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156079/89_06_img_dletbe.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156098/89_08_img_nk6ijy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156076/89_04_img_d1u22n.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156084/89_09_img_aqma6k.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156071/89_02_img_fq0ukq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1785156072/89_03_img_hwougs.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1785156087/89_video_uyhw2n.mp4"
+
+    ]},
+
+
+    {"_id":{"$oid":""},
+  "title":"Metalúrgicos",
+  "description":"Apartamento à venda na Região dos Metalúrgicos por R$ 165.000. Imóvel reformado e pronto para morar, quitado, com vaga rotativa e possibilidade de financiamento. Uma ótima oportunidade para quem busca praticidade, conforto e um imóvel pronto para morar. Entre em contato para mais informações e agendar uma visita!",
+  "price":{"$numberLong":"165000"},
+  "address":"Metalúrgicos - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920954/90_01_img_ssyfbq.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP41",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920954/90_01_img_ssyfbq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920957/90_02_img_lddrvj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920959/90_03_img_slh5po.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920962/90_04_img_dljsol.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920965/90_05_img_cr63pp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920967/90_06_img_bcon4u.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920970/90_07_img_fwgjyk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920974/90_08_img_ul4zjh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920978/90_09_img_ukdeky.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920981/90_10_img_kkvkyf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920984/90_11_img_q2yupq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920987/90_12_img_l1labz.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920991/90_13_img_hlrsln.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920994/90_14_img_i9nqjg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787920997/90_15_img_rrjyqh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921000/90_16_img_ecaqal.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921003/90_17_img_fi7mug.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921006/90_18_img_czqizj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921008/90_19_img_pr9ip6.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921011/90_20_img_porwlc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921015/90_21_img_sobchh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921018/90_22_img_aihsla.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921020/90_23_img_bzhsvg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921023/90_24_img_gt1btd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1787921026/90_25_img_shypc4.jpg"
+    ]},
+
+    
+    
+    
+    {"_id":{"$oid":""},
+  "title":"Inácio Monteiro",
+  "description":"Casa quitada à venda por R$ 350.000, uma excelente oportunidade para quem busca espaço, conforto e segurança para a família. O imóvel conta com 4 quartos, 2 salas, cozinha, lavanderia, quintal e 2 vagas de garagem, oferecendo ambientes amplos para viver bem e receber quem você ama. Uma casa completa, sem financiamento e pronta para se tornar seu novo lar. Entre em contato e agende uma visita!",
+  "price":{"$numberLong":"350000"},
+  "address":"Inácio Monteiro",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284626/91_28-img_hrwj7q.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "4",
+    "area": "m²",
+    "garage": "2"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP42",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284626/91_28-img_hrwj7q.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284626/91_29-img_pwmsgh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284626/91_26-img_g7edwf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284626/91_27-img_eczsm9.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284625/91_25-img_o8e6i8.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284616/91_24-img_xlrwiy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284616/91_24-img_xlrwiy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284615/91_23-img_oqzxn5.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284615/91_22-img_l9hkmp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284615/91_21-img_kgkavd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284615/91_18-img_maovvq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284615/91_19-img_dctfas.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284615/91_20-img_d1vupm.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284615/91_17-img_dd0mpq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284614/91_16-img_nsyoqf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284614/91_15-img_dnqftt.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284601/91_14-img_zxlicw.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284160/91_13-img_dpb0f7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284160/91_12-img_xj40sg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284160/91_10-img_ppk4i1.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284160/91_09-img_wv3rq5.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284160/91_11-img_tufjkf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_08-img_jiwnnt.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_07-img_ygkkmt.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_03-img_tqjqq9.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_02-img_xv7mcb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_04-img_wpmsgy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_05-img_qrxy8c.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_06-img_si0vuo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284159/91_01-img_kcwt3k.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284626/91_30-img_rcpuml.jpg"
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Inácio Monteiro",
+  "description":"Apartamento à venda no Inácio Monteiro por R$ 145.000! Uma ótima oportunidade para quem busca conquistar o próprio imóvel com um valor acessível e sem preocupação com financiamento, já que o imóvel está quitado. São 46m² bem distribuídos em 2 quartos, sala, cozinha, lavanderia e 1 vaga de garagem. Ideal para quem quer sair do aluguel, ter mais segurança e começar a construir seu patrimônio. Entre em contato e saiba mais!",
+  "price":{"$numberLong":"145000"},
+  "address":"Inácio Monteiro",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284639/92_12-img_lvq4uo.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP43",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284646/92_17-img_nhq2ds.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284646/92_16-img_halpyd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284646/92_15-img_z4go11.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284646/92_13-img_xqb5ct.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284646/92_14-img_bjad3a.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284639/92_12-img_lvq4uo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284639/92_08-img_ktdzjv.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284639/92_10-img_vpgga4.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284639/92_11-img_pynjaa.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284638/92_09-img_xlem1n.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284638/92_07-img_cioq0t.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284638/92_06-img_kkltek.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284638/92_05-img_wnkyts.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284629/92_04-img_qegfhu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284627/92_03-img_e2yqsf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284627/92_02-img_r0hbj0.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788284626/92_01-img_n4k6zn.jpg"
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Itaquera",
+  "description":"Casa à venda na região de Itaquera, em travessa da Rua Santeodoro, por R$ 700.000,00! Com 133 m², terreno de esquina e excelente localização, o imóvel oferece 2 dormitórios, 3 banheiros, sala, cozinha, lavanderia, área gourmet, varanda e 2 vagas de garagem. Aceita financiamento bancário e estuda permuta, tornando essa uma excelente oportunidade para quem busca espaço, conforto e praticidade em uma ótima região. Se você procura um imóvel completo para morar ou investir, essa pode ser a oportunidade ideal! Entre em contato e agende uma visita.",
+  "price":{"$numberLong":"700000"},
+  "address":"Travessa da rua San-Teodoro - Itaquera",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958241/93_01-img_jzzhdv.jpg",
+   "facilities": {
+    "bathrooms": "3",
+    "bedrooms": "2",
+    "area": "133m²",
+    "garage": "2"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP44",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958241/93_01-img_jzzhdv.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1788957477/93_01-video_abk0ui.mp4"
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Penha",
+  "description":"Apartamento à venda na região da Penha, próximo à Marginal Tietê, por R$ 400.000,00! Com 42 m², localizado no terceiro andar e com vaga de garagem, o imóvel está em uma ótima localização e conta com condomínio com lazer completo, oferecendo mais conforto e praticidade para toda a família. O condomínio fica em torno de R$ 500,00 e o imóvel aceita financiamento bancário. Uma excelente oportunidade para quem busca morar bem, ter acesso facilitado a importantes vias da cidade e ainda investir em uma região valorizada. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"400000"},
+  "address":"Penha - Próximo a marginal Tietê",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958112/94_17-img_wcpv2p.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "42m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP45",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958117/94_24-img_cfrhhr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958117/94_22-img_dnwixj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958117/94_23-img_gosham.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958112/94_21-img_cryhx8.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958112/94_19-img_vgdq2l.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958112/94_17-img_wcpv2p.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958106/94_15-img_kp2kw8.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958106/94_14-img_jr7k1a.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958106/94_13-img_gpqhzw.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958105/94_12-img_thhxvn.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958101/94_11-img_hznpmg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958099/94_09-img_cnjaef.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958099/94_08-img_ifpx6l.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958087/94_06-img_wqk8qf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958086/94_05-img_xabd58.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958085/94_04-img_ggewzf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958085/94_02-img_tusmvy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958085/94_01-img_dkbtfc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958085/94_03-img_dckxuf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958098/94_07-img_fqsz2j.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958099/94_10-img_vjnjym.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958107/94_16-img_nfn0eb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958112/94_18-img_eicmm7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958118/94_25-img_ji73n3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1788958122/94_28-img_lbli4p.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1788958123/94_video_zdqbh8.mp4"
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Barro Branco",
+  "description":"CASA À VENDA NO BARRO BRANCO. R$ 340.000  ACEITA CONTRAPROPOSTA! Imóvel com 2 pavimentos, composto por garagem para 2 carros, sala, cozinha, banheiro e 2 quartos, sendo 1 com closet, varanda e edícula com banheiro e cômodo independente. Casa arejada, com boa ventilação e potencial para modernização. Estuda troca por outra casa na região do Barro Branco, com volta em dinheiro. Gostou? Entre em contato para mais informações e agende sua visita!",
+  "price":{"$numberLong":"340000"},
+  "address":"Barro branco, Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708619/95-02-img_viavzj.jpg",
+   "facilities": {
+    "bathrooms": "2",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "2"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP46",
+  "financing":" Não informado",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708619/95-07-img_mxt89h.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708619/95-01-img_db0s8y.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708619/95-02-img_viavzj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708619/95-04-img_ozdfhb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708619/95-03-img_ftwaus.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708620/95-06-img_slqy29.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708619/95-08-img_qhbzis.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708620/95-05-img_acbwt6.jpg"
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Ferroviários",
+  "description":"OPORTUNIDADE EM CIDADE TIRADENTES! Apartamento à venda no Ferroviários, Cidade Tiradentes, SP. Está procurando seu cantinho próprio? Confira essa oportunidade! O imóvel possui 2 quartos, sala, cozinha e banheiro reformado. Valor: R$ 95.000,00 à vista! Uma oportunidade para quem deseja conquistar seu imóvel próprio ou investir. Gostou? Entre em contato para mais informações e agende sua visita!",
+  "price":{"$numberLong":"95000"},
+  "address":"Ferroviários - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708620/96-01-img_g4wlhs.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP47",
+  "financing":" NÃO",
+  "iptu":" null",
+  "downPayment":" 95000",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708620/96-01-img_g4wlhs.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708620/96-02-img_lgod5c.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708620/96-03-img_oxm24u.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708621/96-04-img_ostvth.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708621/96-06-img_tbtyak.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708621/96-05-img_daz5dm.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793708621/96-07-img_wd5wps.jpg"
+    ]},
+
+
+     {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Ótima oportunidade na região da Rua Arroio Triunfo! Apartamento de 46 m², em condomínio organizado, com vaga de garagem rotativa e taxa condominial de apenas R$ 80,00. Atualmente, possui prestação pela COHAB de R$ 425,00, com saldo devedor de aproximadamente R$ 47 mil para quitação. Valor de venda: R$ 68.000,00. O imóvel está vazio e disponível para entrega imediata das chaves após a venda. Uma excelente oportunidade para quem deseja conquistar o próprio imóvel ou investir, com baixo custo de condomínio e possibilidade de sair do aluguel. Entre em contato e aproveite essa oportunidade!",
+  "price":{"$numberLong":"68000"},
+  "address":"Rua Arroio Triunfo - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793880326/97-01-img_hx9pj9.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP48",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793880326/97-03-img_zqzgyj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793880326/97-01-img_hx9pj9.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793880326/97-05-img_upk2r5.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793880326/97-04-img_sx5kpx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793880326/97-06-img_uhfano.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1793880326/97-02-img_rjnuu1.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1793880328/97-07-video_i0yunl.mp4"
+   
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"São Teodoro",
+  "description":"Apartamento à venda na Rua São Teodoro, em São Paulo, por R$ 350.000,00. O imóvel possui 56 m², 2 dormitórios, está localizado no 1º andar e conta com vaga de garagem coberta. O condomínio oferece lazer completo, proporcionando mais conforto e qualidade de vida para você e sua família. Imóvel quitado e com possibilidade de financiamento bancário. Uma excelente oportunidade para conquistar seu próprio apartamento em uma localização privilegiada. Entre em contato com a GSA Negócios Imobiliários e agende sua visita!",
+  "price":{"$numberLong":"350000"},
+  "address":"Rua São Teodoro - São Paulo/SP",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932307/98-13-img_ewtbk3.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "56m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP49",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932307/98-13-img_ewtbk3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932303/98-06-img_p1wcdm.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932300/98-02-img_yit8wg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932299/98-01-img_brhhto.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932304/98-10-img_avfwcq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932304/98-09-img_p8nkr4.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932304/98-08-img_valrtc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932303/98-07-img_bd1pug.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932303/98-05-img_yjgwvu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932303/98-04-img_hgp9wd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932299/98-03-img_jhvx8v.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932304/98-11-img_f5abxi.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1794932303/98-01-video_hdagbs.mp4"
+   
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Cidade Líder",
+  "description":"Excelente oportunidade na Cidade Líder, Zona Leste de São Paulo! Apartamento mobiliado por apenas R$ 165.000,00, com 2º andar e elevador, área de lazer com churrasqueira, mercadinho próximo e fácil acesso ao transporte público. Localizado em uma rua de ótima localização, o imóvel está quitado, possui escritura e aceita financiamento bancário. Além disso, o proprietário aceita carro como parte do pagamento, facilitando ainda mais a realização do seu sonho. Uma ótima oportunidade para sair do aluguel e conquistar seu próprio imóvel com um valor acessível. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"165000"},
+  "address":"Cidade Líder - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932299/99_06-img_sn72wz.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP50",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932299/99_09-img_stoees.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932299/99_06-img_sn72wz.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932299/99_07-img_kr02rw.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932298/99_02-img_m3sgyf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932298/99_01-img_djbblf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932298/99_04-img_q9oiam.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932299/99_08-img_r0l7b7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932298/99_05-img_m5m1k4.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794932298/99_03-img_ffj5zr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1794932300/99_01-video_glwppj.mp4"
+   
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Vila Santana",
+  "description":"Apartamento à venda na Rua São Severiano, nº 204, por R$ 198.000,00! O imóvel possui 42 m², 1 dormitório e está localizado no térreo, unidade 03. Conta com área de churrasqueira na parte superior do condomínio, ideal para aproveitar momentos de lazer. Possui condomínio de R$ 213,00 e IPTU de apenas R$ 28,00 mensais. Imóvel quitado, com escritura e pronto para negociação. Uma excelente oportunidade para quem busca conquistar o próprio imóvel, investir ou sair do aluguel com um valor acessível. Entre em contato com a GSA Negócios Imobiliários e agende sua visita!",
+  "price":{"$numberLong":"198000"},
+  "address":"Rua São Severiano, 204, Vila Santana, São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937572/100_01-img_xfdm1o.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "1",
+    "area": "42m²",
+    "garage": "0"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP51",
+  "financing":" Não informado",
+  "iptu":" R$28,00 mensal",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937577/100_08-img_vo4zmp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937578/100_09-img_qufasa.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937577/100_07-img_umfdye.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937576/100_06-img_bneswz.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937573/100_04-img_qk2btj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937573/100_02-img_vgctow.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937579/100_11-img_ppcthh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937579/100_10-img_cx4ci5.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937575/100_05-img_bvjkjo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937573/100_03-img_qmy7mq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794937572/100_01-img_xfdm1o.jpg"
+   
+    ]},
+
+
+     {"_id":{"$oid":""},
+  "title":"Fazenda do Carmo",
+  "description":"Excelente oportunidade de apartamento à venda na região de Fazenda do Carmo por R$ 179.000,00! O imóvel possui 2 dormitórios, está localizado no térreo e conta com garagem fechada, oferecendo mais praticidade e segurança para você e sua família. O condomínio possui taxa mensal de R$ 280,00. O imóvel possui termo de quitação, porém ainda não conta com escritura. Além disso, o proprietário aceita veículo como parte da negociação, facilitando a realização do seu negócio. Uma ótima oportunidade para conquistar seu imóvel próprio! Entre em contato com a GSA Negócios Imobiliários e saiba mais.",
+  "price":{"$numberLong":"179000"},
+  "address":"Fazenda do Carmo - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939985/101_20-img_lu11m9.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP52",
+  "financing":" Não informado",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939985/101_20-img_lu11m9.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939982/101_18-img_uxybm4.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939981/101_17-img_penw1i.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939979/101_16-img_bjnjpn.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939978/101_15-img_lquuty.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939976/101_14-img_xkdthf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939975/101_13-img_m3lb7a.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939973/101_12-img_dito1z.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939968/101_09-img_cydcso.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939967/101_08-img_spi9wi.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939966/101_07-img_kf1inb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939959/101_03-img_ycmkva.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939961/101_04-img_khdzbn.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939962/101_05-img_eeuql7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939965/101_06-img_xvhabb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939970/101_10-img_dtvvnr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939971/101_11-img_tny5vx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939958/101_02-img_ocu7w9.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939957/101_01-img_erzmcl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1794939987/101_21-img_ksts3p.jpg"
+
+  
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Região do 88",
+  "description":"Ótima oportunidade para conquistar seu imóvel próprio na região do 88! Apartamento com 46m², distribuídos em 2 dormitórios, sala, cozinha, lavanderia e banheiro, oferecendo praticidade e conforto para você e sua família. O imóvel possui saldo devedor de apenas R$ 9.000,00, com prestações mensais de R$ 215,00. Valor de venda: R$ 80.000,00 à vista. Uma excelente oportunidade para sair do aluguel e investir no seu próprio patrimônio. Entre em contato e aproveite essa oportunidade!",
+  "price":{"$numberLong":"80000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795013773/102-03_img_nmgkvr.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP53",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795013773/102-03_img_nmgkvr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795013772/102-01_img_gbeguq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795013772/102-04_img_ghtzmi.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795013772/102-02_img_gtiach.jpg"
+  
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"São Mateus",
+  "description":"Excelente oportunidade em São Mateus, localizado no Jardim Colonial! Apartamento de 34,65m², com 2 dormitórios e ambientes bem distribuídos. O condomínio oferece uma estrutura completa de lazer e bem-estar, com piscina, quadras, playground, academia e área recreativa, ideal para aproveitar bons momentos com a família. Localizado em São Mateus. Valor de venda: R$ 250.000,00. Condomínio: R$ 360,00 e IPTU isento. Uma ótima oportunidade para conquistar seu imóvel próprio em um condomínio com lazer completo. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"250000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023768/103-25-img_gsnsgy.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "34m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP54",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023768/103-25-img_gsnsgy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023775/103-32-img_cmwmjx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023774/103-31-img_bmki0n.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023773/103-30-img_qfgsmf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023772/103-29-img_esa7tc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023771/103-28-img_cmdpsp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023770/103-27-img_hw8ccc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023769/103-26-img_re0ek1.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023767/103-24-img_gahvfc.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023766/103-23-img_messq7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023765/103-22-img_foji3x.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023764/103-21-img_g6mpg2.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023764/103-20-img_xv1cvr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023763/103-19-img_djxlfg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023762/103-18-img_m34uji.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023761/103-17-img_xe4bu3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023760/103-16-img_t0xhlr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023759/103-15-img_bvvf4y.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023758/103-14-img_irnqu7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023753/103-08-img_tfg0z9.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023752/103-07-img_qzcyep.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023752/103-06-img_tgabqg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023751/103-05-img_gr5mum.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023757/103-13-img_twvz8x.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023755/103-10-img_xmxfv3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023754/103-09-img_zsiqwl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023756/103-12-img_mbiwfp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023750/103-04-img_dyxzth.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023748/103-03-img_u622iw.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023748/103-02-img_rid7um.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795023747/103-01-img_hbnk8g.jpg"
+  
+    ]},
+
+
+    {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Oportunidade para conquistar seu imóvel próprio! Apartamento à venda no Condomínio Santa Tereza, localizado atrás do Supermercado Negreiros, por apenas R$ 80.000 de entrada + assumir o saldo devedor, com prestação mensal de R$ 1.100. São 33 m² muito bem distribuídos, com 2 dormitórios, 1 banheiro, móveis planejados e localizado no 13º andar, Torre B, proporcionando vista livre e ótima iluminação natural, com sol pela manhã e à tarde. Condomínio novo, ideal para quem busca praticidade e deseja sair do aluguel. O imóvel não possui vaga de garagem. Aproveite essa oportunidade de conquistar seu espaço e começar uma nova etapa com o imóvel próprio! Entre em contato para mais informações e agende sua visita!",
+  "price":{"$numberLong":"80000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696111/104-05-img_t3ned7.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "33m²",
+    "garage": "0"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP55",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696112/104-12-img_ssfqeq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696112/104-11-img_bsljqd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696111/104-05-img_t3ned7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696112/104-09-img_fsesz4.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696112/104-10-img_biregx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696111/104-06-img_iat1uu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696111/104-08-img_cm4zg3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696111/104-07-img_bdycsb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696110/104-03-img_jkrssy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696110/104-04-img_kfmrqd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696105/104-02-img_lwkuev.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795696105/104-01-img_qplgem.jpg"
+  
+    ]},
+
+  {"_id":{"$oid":""},
+  "title":"Cidade Tiradentes",
+  "description":"Casa à venda na Rua Jorge Righetti, uma excelente oportunidade para quem deseja conquistar a casa própria! O imóvel conta com 2 quartos, vaga de garagem e quintal nos fundos, oferecendo praticidade, conforto e um espaço extra para aproveitar com a família. Valor de R$ 260.000,00 diretamente com o proprietário. Imóvel disponível somente para à vista. Não perca essa oportunidade de sair do aluguel e investir no que é seu!",
+  "price":{"$numberLong":"260000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-04-img_acdetb.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP56",
+  "financing":" Não informado",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807694/105-16-img_xdq260.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807694/105-15-img_rvpgyo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807694/105-14-img_ikuwh3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807692/105-13-img_hq8kvt.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807690/105-12-img_d6n6w5.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-08-img_x4a13z.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-07-img_wh2juo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-09-img_tlxd7w.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-11-img_rserdm.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-10-img_yjrwqd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-04-img_acdetb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-02-img_gxej5g.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807689/105-06-img_vbuyyl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807688/105-05-img_ieawpj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807688/105-03-img_tzrxtb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1795807688/105-01-img_qq3cq7.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1795807697/105-video_egawov.mp4"
+  
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Juá Mirim",
+  "description":"Apartamento à venda na região da Juá Mirim, com 34 m², localizado no primeiro andar e com excelente estrutura de lazer e comodidade! O condomínio conta com mercadinho, salão de festas, brinquedoteca, bicicletário e área com churrasqueira. O imóvel está à venda por apenas R$ 79.000,00, com saldo devedor de R$ 150 mil e parcelas de R$ 1.100,00. Não possui vaga de garagem. Uma ótima oportunidade para conquistar seu imóvel próprio com um valor de entrada acessível! Entre em contato e aproveite essa oportunidade!",
+  "price":{"$numberLong":"79000"},
+  "address":"Juá Mirim - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132928/106-11-img_mgyk9i.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "34m²",
+    "garage": "0"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP57",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132932/106-14-img_rffnjs.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132932/106-15-img_i9sr0w.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132932/106-13-img_xpt3rk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132928/106-12-img_zuofz1.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132928/106-11-img_mgyk9i.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132932/106-16-img_wztt1p.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132927/106-07-img_g3v9j4.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132927/106-10-img_wb5q7t.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132927/106-09-img_hpkuj0.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132927/106-08-img_xdyzpo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132927/106-06-img_g4xwap.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132927/106-05-img_axneao.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132927/106-02-img_f5ttfv.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132926/106-03-img_x3kws3.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132926/106-01-img_vsbfmb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796132926/106-04-img_vntsyn.jpg"
+  
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"São Mateus",
+  "description":"Apartamento à venda na Rua Luiz Mateus! Uma excelente oportunidade para conquistar seu imóvel próprio com R$ 180.000,00 de entrada e assumir as parcelas do financiamento de apenas R$ 800,00 mensais. Localizado no 10º andar, o imóvel conta com 2 dormitórios, sala, cozinha, banheiro, sacada, 1 vaga de garagem e móveis planejados inclusos. O condomínio oferece uma ótima estrutura de lazer, com quadra esportiva, salão de festas, brinquedoteca, salão de jogos e academia. Aproveite essa oportunidade de morar com conforto, praticidade e lazer, pagando uma parcela acessível! Entre em contato com a GSA Negócios Imobiliários e agende sua visita. Transferência do financiamento sujeita à aprovação bancária.!",
+  "price":{"$numberLong":"180000"},
+  "address":"São Mateus - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157406/107-08-img_iksupf.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP59",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157406/107-08-img_iksupf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157406/107-09-img_zvdxef.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157410/107-10-img_jfhzrb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157406/107-07-img_qypoil.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157406/107-06-img_wz6e6c.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157405/107-05-img_k3gjqg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157405/107-02-img_eswioy.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157405/107-04-img_gi12jk.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157405/107-03-img_jrwyyd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796157405/107-01-img_ew5fzz.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1796157409/107-01-video_j4r9zv.mp4"
+  
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Metalúrgicos",
+  "description":"Apartamento à venda na região dos Metalúrgicos! Excelente oportunidade para conquistar seu imóvel próprio, com 46 m², localizado no andar térreo, composto por 2 dormitórios, sala, cozinha, banheiro, lavanderia e 1 vaga de garagem rotativa. Valor de R$ 85.000,00 à vista + assumir as parcelas pela SPDA, restando apenas R$ 32.000,00 para quitação total à vista. Uma ótima oportunidade para sair do aluguel e investir no que é seu! Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"85000"},
+  "address":"Cidade Tiradentes - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-01-img_z3x6sb.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP60",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-06-img_x9re6u.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-01-img_z3x6sb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-05-img_xnpqxg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-09-img_wbsjmg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-04-img_dy3vgs.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-08-img_swubcu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-03-img_nbrryu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-02-img_amtry6.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309559/108-07-img_osnx1a.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796309560/108-10-img_aoj8di.jpg"
+  
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Itaquera",
+  "description":"Apartamento à venda no Centro de Itaquera, localizado na Rua Colonial das Missões, próximo à Rua Fontoura Xavier e à estação Dom Bosco! Em condomínio novo, ideal para quem busca conforto, segurança e praticidade, o imóvel conta com 2 dormitórios, sacada, portaria 24 horas e espaço de lazer para toda a família. Valor de venda: R$ 310.000,00, com possibilidade de financiamento bancário, aceitação de veículo como parte do pagamento e o restante em dinheiro. Proprietário estuda propostas! Uma excelente oportunidade para conquistar seu apartamento em uma localização privilegiada, com fácil acesso ao transporte e aos comércios da região. Entre em contato, faça sua proposta e agende uma visita!",
+  "price":{"$numberLong":"310000"},
+  "address":"Itaquera - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322023/109-13-img_n8ha86.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": ""
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP61",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322023/109-13-img_n8ha86.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322026/109-14-img_aawv6l.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322012/109-08-img_vablnf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322010/109-07-img_axwhdg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322008/109-06-img_cie4zv.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322003/109-04-img_a7m8e4.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322001/109-03-img_k31elf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796322006/109-05-img_jf3xiu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796321999/109-02-img_xi64es.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796321994/109-01-img_nfsqdl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1796321999/109-01-video_uuzaqw.mp4"
+  
+    ]},
+
+
+    {"_id":{"$oid":""},
+  "title":"Santo André",
+  "description":"OPORTUNIDADE DE APARTAMENTO À VENDA EM SANTO ANDRÉ! Imóvel amplo com 160m², ideal para quem busca conforto, espaço e qualidade de vida. São 3 dormitórios, sendo 1 suíte, 3 vagas de garagem e uma excelente estrutura de lazer, com espaço para festas, piscina e academia, proporcionando momentos de diversão e comodidade para toda a família. Documentação em ordem, permitindo financiamento bancário. Valor de venda: R$ 950.000,00. Uma excelente oportunidade para conquistar seu novo lar em uma ótima região de Santo André! Entre em contato e agende sua visita.",
+  "price":{"$numberLong":"950000"},
+  "address":"Santo André - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384670/110-20-img_rnkhqj.jpg",
+   "facilities": {
+    "bathrooms": "2",
+    "bedrooms": "3",
+    "area": "160m²",
+    "garage": "3"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP62",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384691/110-39-img_xgoxho.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384691/110-38-img_jtha0u.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384691/110-37-img_yhkudj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384691/110-36-img_vkqrxi.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384691/110-35-img_vnykqu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384690/110-34-img_ohsfeo.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384689/110-33-img_pju4di.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384689/110-32-img_ce7rxg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384689/110-31-img_df3rk2.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384689/110-30-img_cqefkp.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384689/110-29-img_zhxqbi.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384688/110-28-img_gz7bsa.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384688/110-27-img_pr79od.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384679/110-26-img_bvcy2j.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384679/110-25-img_id7tdf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384669/110-24-img_htgvcs.jpg ",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384669/110-23-img_pkx62f.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384669/110-22-img_jye0xa.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384669/110-21-img_zccpis.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384670/110-20-img_rnkhqj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384667/110-19-img_i7lr0i.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384667/110-18-img_fat7a8.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384667/110-17-img_nse7sj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384667/110-16-img_by7y1m.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384666/110-15-img_ppddg2.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384667/110-14-img_iyhqla.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384665/110-13-img_qkftdf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384665/110-12-img_czgayl.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384665/110-11-img_lerziu.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384664/110-10-img_thmq4k.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384664/110-09-img_jqh4mr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384662/110-08-img_xvji7b.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384663/110-07-img_ejdmgq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384664/110-06-img_ccaowb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384662/110-05-img_fgdg7o.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384664/110-04-img_gsgkzd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384664/110-03-img_hkdf3s.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384663/110-02-img_r7zgrn.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796384663/110-01-img_u8blxj.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1796384669/110-01-video_kblthc.mp4"
+  
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Metalúrgicos",
+  "description":"OPORTUNIDADE DE APARTAMENTO À VENDA NA REGIÃO DO METALÚRGICOS! Imóvel com 46 m², localizado na Rua Senador Nelson Carneiro, com 2 dormitórios, sala, cozinha, banheiro, lavanderia e 1 vaga de garagem fixa e coberta. Situado no 4º andar, conta ainda com móveis planejados, proporcionando mais praticidade e conforto para o dia a dia. **Valor de venda: R$ 155.000,00.** Aceita financiamento! Uma excelente oportunidade para conquistar seu imóvel próprio, com ótimo custo-benefício e a praticidade que você procura. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"155000"},
+  "address":"Metalúrgicos - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644185/111-03-img_uekbvo.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP63",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644185/111-03-img_uekbvo.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644185/111-05-img_koubg0.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644185/111-04-img_ig8ulh.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644185/111-02-img_grp4en.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644184/111-01-img_o5n2gt.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644185/111-06-img_anweyp.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796644185/111-07-img_mmd695.jpg"
+  
+    ]},
+
+        {"_id":{"$oid":""},
+  "title":"Setor G",
+  "description":"OPORTUNIDADE DE APARTAMENTO TÉRREO À VENDA EM CIDADE TIRADENTES! Imóvel totalmente reformado e pronto para morar, localizado na Rua Dante Alderigo, no Setor G, com 2 quartos, sala, cozinha, banheiro e vaga de garagem rotativa. Uma excelente opção para quem busca praticidade, conforto e um imóvel pronto para receber sua família, sem precisar se preocupar com reformas. Valor de venda: R$ 150.000,00. Não perca essa oportunidade de conquistar seu imóvel próprio ou investir! Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"150000"},
+  "address":"Setor G - Cidade Tiradentes",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646428/112-09-img_l3zfi3.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "46m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP64",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646428/112-09-img_l3zfi3.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646428/112-08-img_sgpvka.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646428/112-07-img_iclswb.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646428/112-06-img_ieekwb.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646428/112-05-img_ns1gog.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646426/112-04-img_lkgh9l.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646425/112-02-img_bqgng6.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796646426/112-03-img_r3moux.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1796646428/112-01-img_vak4ef.mp4"
+  
+    ]},
+
+    {"_id":{"$oid":""},
+  "title":"Parque do Carmo",
+  "description":"OPORTUNIDADE DE APARTAMENTO À VENDA EM ITAQUERA, PARQUE DO CARMO! Imóvel em condomínio com ótima infraestrutura, oferecendo academia, salão de festas, lavanderia e portaria 24 horas, proporcionando mais conforto, segurança e praticidade para o seu dia a dia. A negociação conta com valor de venda de R$ 115.000,00, saldo devedor de aproximadamente R$ 110.000,00 e prestação mensal de R$ 880,00. Uma excelente oportunidade para quem deseja conquistar seu imóvel próprio ou investir na região! Entre em contato para saber mais detalhes e aproveitar essa oportunidade!",
+  "price":{"$numberLong":"115000"},
+  "address":"Parque do Carmo - Itaquera",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669067/113-01-img_mphe7y.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "44m²",
+    "garage": "0"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP65",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669067/113-01-img_mphe7y.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669068/113-02-img_qaxkik.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669068/113-03-img_vteadj.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669072/113-05-img_kuzaac.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669071/113-04-img_qqp2h9.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669073/113-06-img_ovlghx.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669074/113-07-img_rklthx.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669075/113-08-img_vigzna.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669101/113-12-img_ombogr.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796669076/113-09-img_aftpcw.jpg",
+  "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1796669270/113-video-2_tqh5go.mp4",
+  "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1796669271/113-video_liwy6p.mp4"
+  
+    ]},
+
+
+    {"_id":{"$oid":""},
+  "title":"Itaquera",
+  "description":"OPORTUNIDADE DE SOBRADO À VENDA EM ITAQUERA! Localizado próximo ao Hospital Santa Marcelina, este imóvel possui 65m² muito bem distribuídos, com 2 suítes, banheiro social, sala, cozinha, lavanderia e 1 vaga de garagem. O sobrado será vendido mobiliado, incluindo móveis e eletrodomésticos, oferecendo ainda mais praticidade para quem deseja mudar sem preocupações! Valor de R$ 460.000,00, aceita financiamento, com condomínio de apenas R$ 200,00. Uma excelente oportunidade para conquistar seu imóvel em uma ótima localização, com conforto e praticidade para toda a família. Entre em contato e agende sua visita!",
+  "price":{"$numberLong":"460000"},
+  "address":"Itaquera - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-02-img_lko96g.jpg",
+   "facilities": {
+    "bathrooms": "3",
+    "bedrooms": "2",
+    "area": "65m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP66",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-02-img_lko96g.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-07-img_vkbblq.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-08-img_i3ctzf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755973/114-17-img_ax5twr.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-04-img_vqotvf.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-03-img_jqoj3o.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-01-img_njdxed.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755969/114-12-img_lf3p3x.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-11-img_xfjio6.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-10-img_p7onrg.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-09-img_xlcxte.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755968/114-06-img_wtmk8k.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755972/114-16-img_mdbehe.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796755969/114-13-img_pqulkx.jpg"
+  
+    ]},
+
+
+    {"_id":{"$oid":""},
+  "title":"Guaianases",
+  "description":"OPORTUNIDADE DE CASA EM CONDOMÍNIO FECHADO NA REGIÃO DE GUAIANASES, LAJEADO! Imóvel com 2 dormitórios, sala, cozinha, área de serviço e 1 vaga de garagem, ideal para quem busca conquistar a casa própria com praticidade e segurança. Valor de R$ 130.000,00 à vista + assumir parcelas mensais de apenas R$ 1.600,00. Aceita veículo como parte do pagamento! Uma ótima oportunidade para sair do aluguel e investir no seu próprio imóvel. Entre em contato para mais informações e agende sua visita pelo telefone (11) 94943-0357 Allef Pinheiro.",
+  "price":{"$numberLong":"130000"},
+  "address":"Itaquera - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757988/115-02-img_pf6cui.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "1"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP67",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757988/115-02-img_pf6cui.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757987/115-01-img_f3zwic.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757988/115-03-img_kzbkba.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757988/115-04-img_ue0iic.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757990/115-06-img_itemnn.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757991/115-07-img_doqhii.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757992/115-08-img_vfbaeu.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757992/115-09-img_trlvfh.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757993/115-10-img_rzdosx.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757993/115-11-img_wulluj.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757994/115-12-img_apxckx.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757995/115-13-img_kgxovg.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796757995/115-14-img_msnwlb.jpg"
+  
+    ]},
+
+    
+    {"_id":{"$oid":""},
+  "title":"José Bonifácio",
+  "description":"Excelente oportunidade de investimento em Itaquera, ao lado da estação José Bonifácio da CPTM e próximo à Avenida Jacu-Pêssego! Apartamento com 2 dormitórios, sala, cozinha, banheiro e sacada, sem vaga de garagem. O imóvel já está alugado, garantindo renda desde o momento da aquisição, ideal para quem deseja investir no mercado imobiliário! Negociação com entrada de apenas R$ 75.000,00 e assume o financiamento com parcelas de R$ 890,00 mensais, além de condomínio de R$ 450,00. Aproveite essa oportunidade de adquirir um imóvel bem localizado e começar a investir em patrimônio. Entre em contato para mais informações!",
+  "price":{"$numberLong":"75000"},
+  "address":"José Bonificado - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-01-img_eavadz.jpg",
+   "facilities": {
+    "bathrooms": "1",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "0"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP68",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":"75000",
+  "carrossel":
+  
+  [
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-05-img_v4njeb.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820728/116-10-img_wr2u5c.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820728/116-09-img_bicpeh.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820728/116-12-img_wts64f.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820728/116-11-img_nn2jrn.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820728/116-08-img_s4ca5x.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-07-img_ff4nsx.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-04-img_crhthd.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-06-img_b1ifls.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-03-img_pq90se.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-02-img_zb8gi9.jpg",
+   "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796820727/116-01-img_eavadz.jpg"
+  
+    ]},
+
+     {"_id":{"$oid":""},
+  "title":"Vila Jacuí",
+  "description":"Oportunidade imperdível! Imóvel à venda com 2 quartos, sala, cozinha, banheiro e 2 vagas de garagem, ideal para quem busca conforto, espaço e praticidade para toda a família. Valor de venda: R$ 370.000,00. O proprietário aceita carro como parte do pagamento, facilitando a negociação! Entre em contato para mais informações e aproveite essa oportunidade de conquistar seu novo imóvel!!",
+  "price":{"$numberLong":"370000"},
+  "address":"Vila Jacuí - São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846019/117-18-img_vojsgu.jpg",
+   "facilities": {
+    "bathrooms": "2",
+    "bedrooms": "2",
+    "area": "m²",
+    "garage": "2"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP69",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846022/117-21-img_mzdcpk.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846019/117-18-img_vojsgu.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846017/117-14-img_wb97sc.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846015/117-12-img_ehitx0.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846014/117-10-img_netdmw.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846013/117-09-img_qgtqqj.jpg ",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846012/117-08-img_hiqa2o.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846012/117-07-img_q6o5uw.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846026/117-26-img_cjh9l6.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846022/117-22-img_r6wff6.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846016/117-13-img_elb8g2.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846010/117-05-img_b53kvm.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846007/117-04-img_kt5lgu.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846023/117-23-img_ldyenc.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846019/117-17-img_gtcpxe.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846018/117-16-img_yayois.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846007/117-03-img_jnfonx.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846007/117-02-img_wqj2qc.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846011/117-06-img_ytp0zf.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846015/117-11-img_rqlamm.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846017/117-15-img_iws9lv.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846020/117-19-img_mkoevt.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846021/117-20-img_l9xrfu.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846024/117-24-img_n84uyy.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796846026/117-25-img_ftffkx.jpg"
+  
+    ]},
+
+      {"_id":{"$oid":""},
+  "title":"Itaquera",
+  "description":"Excelente oportunidade em Itaquera! Imóvel com 2 quartos, sendo 1 suíte, área com churrasqueira e 2 vagas de garagem, em um terreno de 100 m² (5x20). Localização privilegiada, a apenas 15 minutos a pé do Shopping Metrô Itaquera e da estação Corinthians-Itaquera, com fácil acesso ao metrô e à CPTM. Aceita financiamento, propostas para pagamento à vista, além de carro ou imóvel de menor valor como parte da negociação. Para financiamento, é necessário ter o nome limpo e renda comprovada. Quer saber quanto precisa de entrada, valor das parcelas e condições de financiamento? Entre em contato e faça uma simulação sem compromisso. Aproveite essa oportunidade de conquistar seu imóvel!",
+  "price":{"$numberLong":"490000"},
+  "address":"Itaquera- São Paulo",
+  "city":"São Paulo",
+  "country":"BR",
+  "image":"https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849026/118-07-img_ckfko7.jpg",
+   "facilities": {
+    "bathrooms": "2",
+    "bedrooms": "2",
+    "area": "100m²",
+    "garage": "2"
+  },
+  "userEmail":"kamillyr284@gmail.com",
+  "createdAt":{"$date":{"$numberLong":"1750284814210"}},
+  "updatedAt":{"$date":{"$numberLong":"1750284814210"}},
+  "code":"AP70",
+  "financing":" SIM",
+  "iptu":" null",
+  "downPayment":" null",
+  "carrossel":
+  
+  [
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849026/118-09-img_gpxy1k.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849026/118-08-img_z1omeu.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849026/118-07-img_ckfko7.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849026/118-03-img_gj0azm.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849026/118-06-img_ezbozl.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849026/118-01-img_hsuse2.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849025/118-05-img_bcjxy8.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849025/118-04-img_sd7brt.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/image/upload/v1796849025/118-02-img_cxh6cy.jpg",
+    "https://res.cloudinary.com/dfwzpqhaz/video/upload/v1796849034/118-video_bjquiy.mp4"
+  
     ]}
+
 
 
 
